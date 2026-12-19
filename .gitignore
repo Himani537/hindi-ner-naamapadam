@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+runs/
+data*/
+naamapadam_raw/
+.pytest_cache/

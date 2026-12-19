@@ -1,0 +1,9 @@
+# smoke-tested with: torch 2.16, transformers 5.27, peft 0.22, datasets 5.2, huggingface_hub 2.8 (CPU)
+torch
+transformers>=4.46
+peft>=0.12
+datasets>=2.20
+huggingface_hub
+accelerate
+bitsandbytes   # only for --qlora (CUDA)
+pytest
