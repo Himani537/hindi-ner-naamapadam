@@ -1,0 +1,14 @@
+{
+ "Qwen/Qwen2.5-1.5B-Instruct": {
+  "vocab_size": 151665,
+  "tokens_per_sentence": 99.444,
+  "tokens_per_word": 4.517512379048744,
+  "chars_per_token": 1.1013434696914846
+ },
+ "google/gemma-3-1b-it": {
+  "error": "You are trying to access a gated repo.\nMake sure to have access to it at https://huggingface.co/google/gemma-3-1b-it.\n403 Client Error. (Request ID: Root=1-6b268547-1148d9a2133fd5840f5a30d0;095eba84-4"
+ },
+ "meta-llama/Llama-3.2-1B-Instruct": {
+  "error": "You are trying to access a gated repo.\nMake sure to have access to it at https://huggingface.co/meta-llama/Llama-3.2-1B-Instruct.\n403 Client Error. (Request ID: Root=1-6b268547-54463793144b29442ba2019"
+ }
+}
